@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "outDir": "js", // bien dich thu muc js
+    "target": "ES6", // biên dịch sang es6
+    "module": "CommonJS", // là tiêu chuẩn được sử dụng trong node.js để làm việc với các module
+    "removeComments": true, // xoa cac comment khi bien dich
+    "esModuleInterop": true,
+    "typeRoots": ["./node_modules/@types", "./types"]
+  }
+}
